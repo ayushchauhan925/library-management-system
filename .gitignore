@@ -1,0 +1,39 @@
+# Compiled output
+target/
+*.class
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+.settings/
+.classpath
+.project
+bin/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets - NEVER commit real credentials
+.env
+.env.local
+application-local.properties
+*.env
+
+# Logs
+*.log
+logs/
+
+# Package files
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
